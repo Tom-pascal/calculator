@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <title>calculator</title>
+    <link rel="stylesheet" href="calculator.css" />
+    <link rel="icon" href="calcicon.webp">
+  </head>
+  <body>
+    
+    <div id="calculator">
+      <div id="display">
+        <input type="text" readonly id="calcscreen" />
+      </div>
+      <div id="numbercontainer">
+        <button class="numbers" onclick="appendtocalcscreen(`1`)">1</button>
+        <button class="numbers" onclick="appendtocalcscreen(`2`)">2</button>
+        <button class="numbers" onclick="appendtocalcscreen(`3`)">3</button>
+        <button class="numbers" onclick="appendtocalcscreen(`4`)">4</button>
+        <button class="numbers" onclick="appendtocalcscreen(`5`)">5</button>
+        <button class="numbers" onclick="appendtocalcscreen(`6`)">6</button>
+        <button class="numbers" onclick="appendtocalcscreen(`7`)">7</button>
+        <button class="numbers" onclick="appendtocalcscreen(`8`)">8</button>
+        <button class="numbers" onclick="appendtocalcscreen(`9`)">9</button>
+        <button class="numbers" onclick="appendtocalcscreen(`0`)">0</button>
+        <button class="numbers" onclick="appendtocalcscreen(`.`)">.</button>
+      </div>
+      <div id="operatorcontainer">
+       <button  onclick="appendtocalcscreen(`-`)">-</button>
+       <button  onclick="appendtocalcscreen(`+`)">+</button>
+       <button  onclick="appendtocalcscreen(`*`)">x</button>
+       <button  onclick="appendtocalcscreen(`/`)">⌹</button>
+       <button  onclick="appendtocalcscreen(`(`)">(</button>
+       <button onclick="appendtocalcscreen(`)`) ">)</button>
+       <button onclick="showanswer()">=</button>
+        
+
+      </div>
+      <div id="extrafunctionality">
+        <button onclick="Clear()">C</button>
+        <button onclick="del()">DEL</button>
+        
+      </div>
+    </div>
+
+    <script src="calculator.js"></script>
+  </body>
+</html>
